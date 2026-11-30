@@ -1,0 +1,3326 @@
+{
+  "1F": {
+    "A-P1": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 0,
+      "orientations": {
+        "0": {
+          "mag_x": -28.339679,
+          "mag_y": 32.315519,
+          "mag_z": -19.23024,
+          "mag_total": 47.093725,
+          "mag_std": 0.4555,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -40.863359,
+          "mag_y": 1.76112,
+          "mag_z": -12.5028,
+          "mag_total": 42.773369,
+          "mag_std": 0.426107,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": -8.54496,
+          "mag_y": -11.94072,
+          "mag_z": -7.74432,
+          "mag_total": 16.618055,
+          "mag_std": 0.466861,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 6.55512,
+          "mag_y": 20.00136,
+          "mag_z": -8.9004,
+          "mag_total": 22.864464,
+          "mag_std": 0.443836,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "A-P2": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 1,
+      "orientations": {
+        "0": {
+          "mag_x": -18.476738,
+          "mag_y": 25.188122,
+          "mag_z": -14.841527,
+          "mag_total": 34.602097,
+          "mag_std": 0.419687,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -23.602047,
+          "mag_y": -18.832001,
+          "mag_z": -17.175427,
+          "mag_total": 34.745787,
+          "mag_std": 0.463732,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 16.714783,
+          "mag_y": -26.478946,
+          "mag_z": -13.676554,
+          "mag_total": 34.179344,
+          "mag_std": 0.44978,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 29.265506,
+          "mag_y": 17.229075,
+          "mag_z": -11.290046,
+          "mag_total": 35.803347,
+          "mag_std": 0.415237,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "A-P3": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 2,
+      "orientations": {
+        "0": {
+          "mag_x": -21.688313,
+          "mag_y": 22.635188,
+          "mag_z": -19.025438,
+          "mag_total": 36.670821,
+          "mag_std": 0.128671,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -29.276626,
+          "mag_y": -21.017626,
+          "mag_z": -16.806845,
+          "mag_total": 39.768881,
+          "mag_std": 0.187649,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 20.147907,
+          "mag_y": -23.391376,
+          "mag_z": -14.525063,
+          "mag_total": 34.121074,
+          "mag_std": 0.156985,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 28.028907,
+          "mag_y": 22.961063,
+          "mag_z": -16.864313,
+          "mag_total": 39.96656,
+          "mag_std": 0.151864,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "A-P4": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 3,
+      "orientations": {
+        "0": {
+          "mag_x": -24.8426,
+          "mag_y": 25.772,
+          "mag_z": -18.0166,
+          "mag_total": 40.1072,
+          "mag_std": 0.2241,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -20.5289,
+          "mag_y": -20.8408,
+          "mag_z": -23.3613,
+          "mag_total": 37.4416,
+          "mag_std": 0.2504,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 20.951,
+          "mag_y": -25.6171,
+          "mag_z": -18.4557,
+          "mag_total": 37.8936,
+          "mag_std": 0.1792,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 28.0422,
+          "mag_y": 23.4083,
+          "mag_z": -14.796,
+          "mag_total": 39.4205,
+          "mag_std": 0.2961,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "A-P5": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 4,
+      "orientations": {
+        "0": {
+          "mag_x": -11.825278,
+          "mag_y": 19.522833,
+          "mag_z": 0.376058,
+          "mag_total": 22.924989,
+          "mag_std": 1.430505,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 5.6991,
+          "mag_y": -29.419276,
+          "mag_z": 2.36835,
+          "mag_total": 30.081955,
+          "mag_std": 0.58132,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 54.070877,
+          "mag_y": -13.953076,
+          "mag_z": 3.1392,
+          "mag_total": 55.943092,
+          "mag_std": 0.544023,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 45.332401,
+          "mag_y": 41.769452,
+          "mag_z": 0.2457,
+          "mag_total": 61.655534,
+          "mag_std": 0.65613,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "A-P6": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 5,
+      "orientations": {
+        "0": {
+          "mag_x": -29.369759,
+          "mag_y": 10.36656,
+          "mag_z": -10.16304,
+          "mag_total": 32.768089,
+          "mag_std": 0.583191,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -15.86136,
+          "mag_y": -42.957119,
+          "mag_z": -7.87272,
+          "mag_total": 46.468731,
+          "mag_std": 0.470948,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": 36.650399,
+          "mag_y": -19.3812,
+          "mag_z": -8.14896,
+          "mag_total": 42.262897,
+          "mag_std": 0.694878,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 13.76352,
+          "mag_y": 36.611279,
+          "mag_z": -14.53488,
+          "mag_total": 41.764894,
+          "mag_std": 1.143133,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "A-P8": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 7,
+      "orientations": {
+        "0": {
+          "mag_x": -30.81947,
+          "mag_y": 17.186251,
+          "mag_z": -13.611001,
+          "mag_total": 37.824076,
+          "mag_std": 0.136052,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -20.282063,
+          "mag_y": -30.330189,
+          "mag_z": -12.057563,
+          "mag_total": 38.429497,
+          "mag_std": 0.1584,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 32.382752,
+          "mag_y": -14.705813,
+          "mag_z": -11.964188,
+          "mag_total": 37.525353,
+          "mag_std": 0.209382,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 22.496813,
+          "mag_y": 32.709939,
+          "mag_z": -15.764626,
+          "mag_total": 42.716042,
+          "mag_std": 0.188119,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "A-P9": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 8,
+      "orientations": {
+        "0": {
+          "mag_x": -36.317,
+          "mag_y": 19.8519,
+          "mag_z": -17.1765,
+          "mag_total": 44.8209,
+          "mag_std": 0.1844,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -21.3282,
+          "mag_y": -34.1526,
+          "mag_z": -19.9585,
+          "mag_total": 44.9483,
+          "mag_std": 0.2469,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 32.1093,
+          "mag_y": -21.5944,
+          "mag_z": -12.7964,
+          "mag_total": 40.7767,
+          "mag_std": 0.2658,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 21.498,
+          "mag_y": 34.6094,
+          "mag_z": -11.2286,
+          "mag_total": 42.2661,
+          "mag_std": 0.3278,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "A-P10": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 9,
+      "orientations": {
+        "0": {
+          "mag_x": -9.189006,
+          "mag_y": 25.322591,
+          "mag_z": -4.579142,
+          "mag_total": 27.346227,
+          "mag_std": 0.606839,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": -3.139575,
+          "mag_y": -31.007522,
+          "mag_z": -0.323574,
+          "mag_total": 31.223649,
+          "mag_std": 1.17362,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 54.874174,
+          "mag_y": -19.887124,
+          "mag_z": 1.816792,
+          "mag_total": 58.406306,
+          "mag_std": 0.542485,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 49.342502,
+          "mag_y": 37.272847,
+          "mag_z": -2.585426,
+          "mag_total": 61.911259,
+          "mag_std": 0.706712,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "A-P11": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 10,
+      "orientations": {
+        "0": {
+          "mag_x": -45.629715,
+          "mag_y": 9.416025,
+          "mag_z": -27.462397,
+          "mag_total": 54.105547,
+          "mag_std": 1.590843,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -39.971519,
+          "mag_y": -69.238078,
+          "mag_z": -16.44504,
+          "mag_total": 81.624958,
+          "mag_std": 0.486251,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": 14.91336,
+          "mag_y": -52.863359,
+          "mag_z": -19.65048,
+          "mag_total": 58.340578,
+          "mag_std": 0.539896,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 10.8696,
+          "mag_y": 10.85736,
+          "mag_z": -43.301039,
+          "mag_total": 45.95326,
+          "mag_std": 0.437031,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "A-P12": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 11,
+      "orientations": {
+        "0": {
+          "mag_x": -29.973295,
+          "mag_y": 18.565072,
+          "mag_z": -4.0011,
+          "mag_total": 35.491511,
+          "mag_std": 0.436742,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -17.515304,
+          "mag_y": -31.99722,
+          "mag_z": -3.49532,
+          "mag_total": 36.658014,
+          "mag_std": 0.446352,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 40.119117,
+          "mag_y": -18.445529,
+          "mag_z": 2.173755,
+          "mag_total": 44.216715,
+          "mag_std": 0.423164,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 20.773486,
+          "mag_y": 38.344705,
+          "mag_z": 2.386637,
+          "mag_total": 43.686943,
+          "mag_std": 0.433261,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "A-P13": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 12,
+      "orientations": {
+        "0": {
+          "mag_x": -27.187314,
+          "mag_y": 16.549876,
+          "mag_z": -15.307594,
+          "mag_total": 35.320591,
+          "mag_std": 0.133456,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -20.842501,
+          "mag_y": -29.444439,
+          "mag_z": -12.057844,
+          "mag_total": 38.038635,
+          "mag_std": 0.153801,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 29.684251,
+          "mag_y": -14.513813,
+          "mag_z": -14.259938,
+          "mag_total": 35.989721,
+          "mag_std": 0.143672,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 20.766282,
+          "mag_y": 27.794532,
+          "mag_z": -16.877813,
+          "mag_total": 38.586484,
+          "mag_std": 0.173202,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "A-P14": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 13,
+      "orientations": {
+        "0": {
+          "mag_x": -26.9741,
+          "mag_y": 19.2571,
+          "mag_z": -17.0538,
+          "mag_total": 37.2917,
+          "mag_std": 0.2081,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -20.1336,
+          "mag_y": -25.5814,
+          "mag_z": -20.9824,
+          "mag_total": 38.757,
+          "mag_std": 0.2427,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 24.9837,
+          "mag_y": -21.4523,
+          "mag_z": -18.7566,
+          "mag_total": 37.9005,
+          "mag_std": 0.1442,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 21.8903,
+          "mag_y": 25.4215,
+          "mag_z": -11.4582,
+          "mag_total": 35.4944,
+          "mag_std": 0.2505,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "A-P15": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 14,
+      "orientations": {
+        "0": {
+          "mag_x": -2.87218,
+          "mag_y": 23.509376,
+          "mag_z": 0.40747,
+          "mag_total": 23.706478,
+          "mag_std": 0.616828,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": -0.334084,
+          "mag_y": -21.508604,
+          "mag_z": 4.036412,
+          "mag_total": 21.934559,
+          "mag_std": 0.824774,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 46.015321,
+          "mag_y": -17.218065,
+          "mag_z": 5.826296,
+          "mag_total": 49.487527,
+          "mag_std": 0.565795,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 46.287751,
+          "mag_y": 30.681976,
+          "mag_z": 1.80585,
+          "mag_total": 55.578857,
+          "mag_std": 0.679503,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "A-P16": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 15,
+      "orientations": {
+        "0": {
+          "mag_x": -0.481198,
+          "mag_y": 21.27386,
+          "mag_z": -0.714678,
+          "mag_total": 21.318296,
+          "mag_std": 0.699069,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 2.365278,
+          "mag_y": -21.639044,
+          "mag_z": 3.412423,
+          "mag_total": 22.058018,
+          "mag_std": 0.614783,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 44.804488,
+          "mag_y": -16.510737,
+          "mag_z": 1.990534,
+          "mag_total": 47.837004,
+          "mag_std": 0.522032,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 44.087193,
+          "mag_y": 28.428705,
+          "mag_z": 0.347145,
+          "mag_total": 52.470169,
+          "mag_std": 0.71922,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "A-P17": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 16,
+      "orientations": {
+        "0": {
+          "mag_x": -5.371119,
+          "mag_y": 16.226916,
+          "mag_z": -6.581326,
+          "mag_total": 18.3419,
+          "mag_std": 0.584093,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 5.819493,
+          "mag_y": -28.160196,
+          "mag_z": -2.181609,
+          "mag_total": 28.8536,
+          "mag_std": 0.585841,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 51.993904,
+          "mag_y": -11.975807,
+          "mag_z": -4.506578,
+          "mag_total": 53.578447,
+          "mag_std": 0.613695,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 38.174477,
+          "mag_y": 32.231401,
+          "mag_z": -7.967175,
+          "mag_total": 50.60279,
+          "mag_std": 0.660089,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "A-P18": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 17,
+      "orientations": {
+        "0": {
+          "mag_x": -8.32279,
+          "mag_y": 19.584986,
+          "mag_z": 0.055488,
+          "mag_total": 21.310012,
+          "mag_std": 0.686545,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 0.581925,
+          "mag_y": -28.802851,
+          "mag_z": 3.70575,
+          "mag_total": 29.067194,
+          "mag_std": 0.748302,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 53.795904,
+          "mag_y": -13.749053,
+          "mag_z": 1.947157,
+          "mag_total": 55.567433,
+          "mag_std": 0.553543,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 40.086963,
+          "mag_y": 36.354638,
+          "mag_z": -1.710015,
+          "mag_total": 54.153028,
+          "mag_std": 0.674726,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "A-P19": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 18,
+      "orientations": {
+        "0": {
+          "mag_x": -24.0734,
+          "mag_y": 18.8527,
+          "mag_z": -19.4384,
+          "mag_total": 36.2429,
+          "mag_std": 0.517,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -22.2524,
+          "mag_y": -26.9524,
+          "mag_z": -18.3336,
+          "mag_total": 39.4932,
+          "mag_std": 0.2019,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 26.4684,
+          "mag_y": -21.1176,
+          "mag_z": -16.5574,
+          "mag_total": 37.7062,
+          "mag_std": 0.1089,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 19.8824,
+          "mag_y": 25.6122,
+          "mag_z": -16.303,
+          "mag_total": 36.322,
+          "mag_std": 0.2349,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "A-P21": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 20,
+      "orientations": {
+        "0": {
+          "mag_x": -20.12808,
+          "mag_y": 15.68064,
+          "mag_z": -1.21248,
+          "mag_total": 25.59776,
+          "mag_std": 0.943877,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -16.6032,
+          "mag_y": -35.369759,
+          "mag_z": 1.55328,
+          "mag_total": 39.111532,
+          "mag_std": 0.635491,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": 46.353839,
+          "mag_y": -12.03792,
+          "mag_z": 38.768879,
+          "mag_total": 61.634562,
+          "mag_std": 1.342797,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 27.787919,
+          "mag_y": 21.87624,
+          "mag_z": 1.22112,
+          "mag_total": 35.393299,
+          "mag_std": 0.488795,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "A-P22": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 21,
+      "orientations": {
+        "0": {
+          "mag_x": -31.055388,
+          "mag_y": 26.350264,
+          "mag_z": -10.451888,
+          "mag_total": 42.065434,
+          "mag_std": 0.472746,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -21.328192,
+          "mag_y": -28.952959,
+          "mag_z": -9.166239,
+          "mag_total": 37.127955,
+          "mag_std": 0.457259,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 35.973402,
+          "mag_y": -22.08057,
+          "mag_z": -3.149082,
+          "mag_total": 42.338323,
+          "mag_std": 0.491072,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 31.019307,
+          "mag_y": 35.193909,
+          "mag_z": -4.677867,
+          "mag_total": 47.152796,
+          "mag_std": 0.368404,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "A-P23": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 22,
+      "orientations": {
+        "0": {
+          "mag_x": -35.605689,
+          "mag_y": 15.351844,
+          "mag_z": -25.532532,
+          "mag_total": 46.42659,
+          "mag_std": 0.145148,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -19.189313,
+          "mag_y": -38.32097,
+          "mag_z": -21.457782,
+          "mag_total": 47.929641,
+          "mag_std": 0.150591,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 39.682408,
+          "mag_y": -17.56622,
+          "mag_z": -22.434563,
+          "mag_total": 48.853931,
+          "mag_std": 0.184259,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 22.195782,
+          "mag_y": 39.688689,
+          "mag_z": -26.213064,
+          "mag_total": 52.490335,
+          "mag_std": 0.172172,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "A-P24": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 23,
+      "orientations": {
+        "0": {
+          "mag_x": -31.0846,
+          "mag_y": 13.21,
+          "mag_z": -25.077,
+          "mag_total": 42.0888,
+          "mag_std": 0.2263,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -15.0879,
+          "mag_y": -35.4925,
+          "mag_z": -24.7732,
+          "mag_total": 45.8664,
+          "mag_std": 0.2659,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 35.7989,
+          "mag_y": -17.593,
+          "mag_z": -22.9272,
+          "mag_total": 46.0174,
+          "mag_std": 0.1882,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 17.4824,
+          "mag_y": 31.4696,
+          "mag_z": -24.701,
+          "mag_total": 43.6763,
+          "mag_std": 0.2432,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "A-P26": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 25,
+      "orientations": {
+        "0": {
+          "mag_x": -101.261038,
+          "mag_y": -58.574879,
+          "mag_z": 0.2124,
+          "mag_total": 116.984245,
+          "mag_std": 0.501976,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -77.145118,
+          "mag_y": -95.704078,
+          "mag_z": 36.172319,
+          "mag_total": 128.1498,
+          "mag_std": 0.849293,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": -38.672879,
+          "mag_y": -89.363278,
+          "mag_z": 18.94272,
+          "mag_total": 99.67574,
+          "mag_std": 4.189414,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 7.49424,
+          "mag_y": 62.084638,
+          "mag_z": 40.434239,
+          "mag_total": 74.507231,
+          "mag_std": 0.597796,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "A-P27": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 26,
+      "orientations": {
+        "0": {
+          "mag_x": -26.027067,
+          "mag_y": 12.525896,
+          "mag_z": -6.956187,
+          "mag_total": 29.724269,
+          "mag_std": 0.434108,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -7.341918,
+          "mag_y": -27.838072,
+          "mag_z": -6.285251,
+          "mag_total": 29.490519,
+          "mag_std": 0.497773,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 32.549568,
+          "mag_y": -11.604769,
+          "mag_z": -3.65493,
+          "mag_total": 34.760864,
+          "mag_std": 0.4477,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 14.987344,
+          "mag_y": 31.146335,
+          "mag_z": -3.901827,
+          "mag_total": 34.799679,
+          "mag_std": 0.495399,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "A-P28": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 27,
+      "orientations": {
+        "0": {
+          "mag_x": -30.013314,
+          "mag_y": 10.539844,
+          "mag_z": -16.304345,
+          "mag_total": 35.746162,
+          "mag_std": 0.171807,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -11.686875,
+          "mag_y": -30.868314,
+          "mag_z": -14.038876,
+          "mag_total": 35.869947,
+          "mag_std": 0.146732,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 33.000845,
+          "mag_y": -8.335594,
+          "mag_z": -14.462251,
+          "mag_total": 36.984485,
+          "mag_std": 0.190151,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 16.521376,
+          "mag_y": 31.611376,
+          "mag_z": -15.026813,
+          "mag_total": 38.710893,
+          "mag_std": 0.210897,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "A-P29": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 28,
+      "orientations": {
+        "0": {
+          "mag_x": -32.8953,
+          "mag_y": 17.6933,
+          "mag_z": -17.4927,
+          "mag_total": 41.2641,
+          "mag_std": 0.2151,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -14.0663,
+          "mag_y": -36.5168,
+          "mag_z": -16.6155,
+          "mag_total": 42.5442,
+          "mag_std": 0.2035,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 33.5294,
+          "mag_y": -18.1873,
+          "mag_z": -12.4988,
+          "mag_total": 40.1475,
+          "mag_std": 0.1111,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 19.1928,
+          "mag_y": 32.518,
+          "mag_z": -7.9954,
+          "mag_total": 38.6244,
+          "mag_std": 0.4212,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "A-P31": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 30,
+      "orientations": {
+        "0": {
+          "mag_x": -79.346638,
+          "mag_y": -81.913438,
+          "mag_z": -37.359359,
+          "mag_total": 120.008267,
+          "mag_std": 0.751955,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -72.103198,
+          "mag_y": -131.314557,
+          "mag_z": -36.665759,
+          "mag_total": 154.230861,
+          "mag_std": 0.476543,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": -22.0812,
+          "mag_y": -119.828157,
+          "mag_z": -35.486159,
+          "mag_total": 126.910184,
+          "mag_std": 0.513002,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": -39.210239,
+          "mag_y": -66.662639,
+          "mag_z": -39.285359,
+          "mag_total": 86.748465,
+          "mag_std": 0.517461,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "A-P32": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 31,
+      "orientations": {
+        "0": {
+          "mag_x": -21.039161,
+          "mag_y": 18.861892,
+          "mag_z": -4.695477,
+          "mag_total": 28.662871,
+          "mag_std": 0.498722,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -15.276164,
+          "mag_y": -21.622786,
+          "mag_z": -6.070517,
+          "mag_total": 27.18217,
+          "mag_std": 0.462434,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 29.42265,
+          "mag_y": -17.782168,
+          "mag_z": -1.028419,
+          "mag_total": 34.409156,
+          "mag_std": 0.45841,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 20.094074,
+          "mag_y": 27.001524,
+          "mag_z": -2.040175,
+          "mag_total": 33.735631,
+          "mag_std": 0.45207,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "A-P33": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 32,
+      "orientations": {
+        "0": {
+          "mag_x": -24.210657,
+          "mag_y": 14.092969,
+          "mag_z": -16.033126,
+          "mag_total": 32.27819,
+          "mag_std": 0.145046,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -17.010657,
+          "mag_y": -25.60847,
+          "mag_z": -12.682969,
+          "mag_total": 33.257959,
+          "mag_std": 0.147123,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 26.54972,
+          "mag_y": -14.059876,
+          "mag_z": -14.172188,
+          "mag_total": 33.21901,
+          "mag_std": 0.158653,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 19.718813,
+          "mag_y": 27.330095,
+          "mag_z": -15.591938,
+          "mag_total": 37.134846,
+          "mag_std": 0.18094,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "A-P34": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 33,
+      "orientations": {
+        "0": {
+          "mag_x": -26.9209,
+          "mag_y": 18.5918,
+          "mag_z": -12.4777,
+          "mag_total": 35.1833,
+          "mag_std": 0.2723,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -22.3997,
+          "mag_y": -24.1185,
+          "mag_z": -13.875,
+          "mag_total": 35.7302,
+          "mag_std": 0.1818,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 22.6829,
+          "mag_y": -19.0796,
+          "mag_z": -13.133,
+          "mag_total": 32.4352,
+          "mag_std": 0.1496,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 18.3745,
+          "mag_y": 25.1679,
+          "mag_z": -9.7583,
+          "mag_total": 32.662,
+          "mag_std": 0.2146,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "A-P35": {
+      "venue": "故宮",
+      "corridor": "A",
+      "distance_m": 34,
+      "orientations": {
+        "0": {
+          "mag_x": 2.329819,
+          "mag_y": 21.530272,
+          "mag_z": 1.866792,
+          "mag_total": 21.892929,
+          "mag_std": 2.080438,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 4.522575,
+          "mag_y": -19.909501,
+          "mag_z": 5.53485,
+          "mag_total": 21.174643,
+          "mag_std": 0.640327,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 43.891952,
+          "mag_y": -14.140051,
+          "mag_z": 5.20335,
+          "mag_total": 46.417736,
+          "mag_std": 0.550204,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 42.213981,
+          "mag_y": 25.473828,
+          "mag_z": 0.579413,
+          "mag_total": 49.322579,
+          "mag_std": 0.761698,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "B-P36": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 35,
+      "orientations": {
+        "0": {
+          "mag_x": -82.148158,
+          "mag_y": -34.054079,
+          "mag_z": -17.32512,
+          "mag_total": 90.601244,
+          "mag_std": 0.448126,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -70.559998,
+          "mag_y": -68.846638,
+          "mag_z": -8.59656,
+          "mag_total": 98.959135,
+          "mag_std": 0.569699,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": -23.90952,
+          "mag_y": -71.929438,
+          "mag_z": -1.04688,
+          "mag_total": 75.809486,
+          "mag_std": 0.533784,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 0.74808,
+          "mag_y": 5.0472,
+          "mag_z": 49.913759,
+          "mag_total": 64.547755,
+          "mag_std": 15.980855,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "B-P37": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 36,
+      "orientations": {
+        "0": {
+          "mag_x": -12.80557,
+          "mag_y": 15.19573,
+          "mag_z": -6.135625,
+          "mag_total": 20.999864,
+          "mag_std": 0.488665,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -12.914693,
+          "mag_y": -12.856305,
+          "mag_z": -8.48508,
+          "mag_total": 20.118032,
+          "mag_std": 0.453245,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 19.772223,
+          "mag_y": -15.549528,
+          "mag_z": -5.70759,
+          "mag_total": 25.821369,
+          "mag_std": 0.530827,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 19.403805,
+          "mag_y": 18.119181,
+          "mag_z": -3.831526,
+          "mag_total": 26.84497,
+          "mag_std": 0.505801,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "B-P38": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 37,
+      "orientations": {
+        "0": {
+          "mag_x": -16.079157,
+          "mag_y": 18.904688,
+          "mag_z": -26.911407,
+          "mag_total": 36.609469,
+          "mag_std": 0.177224,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -20.193094,
+          "mag_y": -17.687907,
+          "mag_z": -25.602939,
+          "mag_total": 37.097228,
+          "mag_std": 0.131678,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 17.819813,
+          "mag_y": -13.744407,
+          "mag_z": -24.804001,
+          "mag_total": 33.493217,
+          "mag_std": 0.188294,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 18.707532,
+          "mag_y": 19.271907,
+          "mag_z": -25.754157,
+          "mag_total": 37.214216,
+          "mag_std": 0.410954,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "B-P39": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 38,
+      "orientations": {
+        "0": {
+          "mag_x": -24.7637,
+          "mag_y": 26.9979,
+          "mag_z": -25.8823,
+          "mag_total": 44.8805,
+          "mag_std": 0.1736,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -24.0973,
+          "mag_y": -26.0949,
+          "mag_z": -28.0233,
+          "mag_total": 45.2534,
+          "mag_std": 0.2205,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 27.6912,
+          "mag_y": -21.7163,
+          "mag_z": -20.6346,
+          "mag_total": 40.8082,
+          "mag_std": 0.2569,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 23.9571,
+          "mag_y": 25.7344,
+          "mag_z": -24.9593,
+          "mag_total": 43.1239,
+          "mag_std": 0.2259,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "B-P40": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 39,
+      "orientations": {
+        "0": {
+          "mag_x": 0.2847,
+          "mag_y": 25.821526,
+          "mag_z": -14.387326,
+          "mag_total": 29.577051,
+          "mag_std": 0.70352,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": -4.698061,
+          "mag_y": -21.519797,
+          "mag_z": -7.87523,
+          "mag_total": 23.41079,
+          "mag_std": 0.666131,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 45.667532,
+          "mag_y": -23.663263,
+          "mag_z": -2.586967,
+          "mag_total": 51.508596,
+          "mag_std": 0.599839,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 49.761048,
+          "mag_y": 27.14143,
+          "mag_z": -11.663419,
+          "mag_total": 57.877731,
+          "mag_std": 0.638299,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "B-P41": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 40,
+      "orientations": {
+        "0": {
+          "mag_x": -49.378319,
+          "mag_y": -33.368399,
+          "mag_z": -32.784479,
+          "mag_total": 68.022923,
+          "mag_std": 0.67211,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -57.325199,
+          "mag_y": -77.106478,
+          "mag_z": -21.6336,
+          "mag_total": 98.489322,
+          "mag_std": 0.536446,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": -1.93584,
+          "mag_y": -47.260559,
+          "mag_z": -41.484959,
+          "mag_total": 62.923446,
+          "mag_std": 0.572922,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 25.628159,
+          "mag_y": 13.7616,
+          "mag_z": -36.738239,
+          "mag_total": 46.869627,
+          "mag_std": 0.484832,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "B-P42": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 41,
+      "orientations": {
+        "0": {
+          "mag_x": -18.997324,
+          "mag_y": 38.082369,
+          "mag_z": -27.248539,
+          "mag_total": 50.54253,
+          "mag_std": 0.459884,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -32.781194,
+          "mag_y": -23.90637,
+          "mag_z": -24.156345,
+          "mag_total": 47.232241,
+          "mag_std": 0.400448,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 31.168333,
+          "mag_y": -28.31379,
+          "mag_z": -15.967911,
+          "mag_total": 45.147011,
+          "mag_std": 0.502687,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 36.194818,
+          "mag_y": 22.901591,
+          "mag_z": -19.86395,
+          "mag_total": 47.235069,
+          "mag_std": 0.471939,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "B-P43": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 42,
+      "orientations": {
+        "0": {
+          "mag_x": -26.605595,
+          "mag_y": 26.32022,
+          "mag_z": -34.851658,
+          "mag_total": 51.141366,
+          "mag_std": 0.221476,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -27.684657,
+          "mag_y": -27.676126,
+          "mag_z": -28.938376,
+          "mag_total": 48.682087,
+          "mag_std": 0.152267,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 27.757501,
+          "mag_y": -24.202126,
+          "mag_z": -25.276782,
+          "mag_total": 44.672843,
+          "mag_std": 0.191128,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 33.815345,
+          "mag_y": 31.585032,
+          "mag_z": -31.109251,
+          "mag_total": 55.759941,
+          "mag_std": 0.214911,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "B-P44": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 43,
+      "orientations": {
+        "0": {
+          "mag_x": -21.6325,
+          "mag_y": 22.3651,
+          "mag_z": -36.0217,
+          "mag_total": 47.6695,
+          "mag_std": 0.2384,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -18.0534,
+          "mag_y": -26.0038,
+          "mag_z": -34.65,
+          "mag_total": 46.9391,
+          "mag_std": 0.2136,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 23.1445,
+          "mag_y": -24.6089,
+          "mag_z": -28.5898,
+          "mag_total": 44.3169,
+          "mag_std": 0.2473,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 22.3061,
+          "mag_y": 25.702,
+          "mag_z": -27.97,
+          "mag_total": 44.0664,
+          "mag_std": 0.2278,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "B-P45": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 44,
+      "orientations": {
+        "0": {
+          "mag_x": 4.1969,
+          "mag_y": 21.671069,
+          "mag_z": -16.875454,
+          "mag_total": 27.798967,
+          "mag_std": 0.671309,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 1.240845,
+          "mag_y": -19.901531,
+          "mag_z": -10.862863,
+          "mag_total": 22.729615,
+          "mag_std": 0.647953,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 41.926991,
+          "mag_y": -18.077297,
+          "mag_z": -9.783444,
+          "mag_total": 46.705015,
+          "mag_std": 0.507443,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 44.318327,
+          "mag_y": 22.619701,
+          "mag_z": -15.464401,
+          "mag_total": 52.116525,
+          "mag_std": 0.691721,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "B-P46": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 45,
+      "orientations": {
+        "0": {
+          "mag_x": -50.837279,
+          "mag_y": -4.9416,
+          "mag_z": 23.799599,
+          "mag_total": 63.697731,
+          "mag_std": 5.508339,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -63.101519,
+          "mag_y": -77.413678,
+          "mag_z": 6.71592,
+          "mag_total": 100.102276,
+          "mag_std": 0.484856,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": -22.39968,
+          "mag_y": -70.592398,
+          "mag_z": 6.34632,
+          "mag_total": 74.335384,
+          "mag_std": 0.555356,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": -26.662559,
+          "mag_y": -26.606399,
+          "mag_z": 2.54952,
+          "mag_total": 37.768761,
+          "mag_std": 0.570381,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "C-P47": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 46,
+      "orientations": {
+        "0": {
+          "mag_x": -20.182008,
+          "mag_y": 17.618378,
+          "mag_z": -18.659598,
+          "mag_total": 32.66172,
+          "mag_std": 0.466912,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -14.481149,
+          "mag_y": -23.165105,
+          "mag_z": -18.364186,
+          "mag_total": 32.976599,
+          "mag_std": 0.448332,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 29.005004,
+          "mag_y": -17.896159,
+          "mag_z": -15.521139,
+          "mag_total": 37.467031,
+          "mag_std": 0.48288,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 22.179574,
+          "mag_y": 23.304909,
+          "mag_z": -17.34382,
+          "mag_total": 36.592413,
+          "mag_std": 0.525705,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "B-P48": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 47,
+      "orientations": {
+        "0": {
+          "mag_x": -27.569814,
+          "mag_y": 17.488594,
+          "mag_z": -32.737877,
+          "mag_total": 46.238402,
+          "mag_std": 0.217844,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -20.660157,
+          "mag_y": -30.399189,
+          "mag_z": -35.730939,
+          "mag_total": 51.264511,
+          "mag_std": 0.156574,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 30.482626,
+          "mag_y": -18.480844,
+          "mag_z": -34.836189,
+          "mag_total": 49.848101,
+          "mag_std": 0.465283,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 26.099814,
+          "mag_y": 26.578689,
+          "mag_z": -39.111939,
+          "mag_total": 54.016039,
+          "mag_std": 0.474053,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "C-P49": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 48,
+      "orientations": {
+        "0": {
+          "mag_x": -25.0509,
+          "mag_y": 22.9802,
+          "mag_z": -30.5569,
+          "mag_total": 45.7759,
+          "mag_std": 0.1902,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -20.1985,
+          "mag_y": -28.0244,
+          "mag_z": -29.1804,
+          "mag_total": 45.2512,
+          "mag_std": 0.1855,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 28.5274,
+          "mag_y": -21.2433,
+          "mag_z": -23.9575,
+          "mag_total": 42.9223,
+          "mag_std": 0.1707,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 21.6518,
+          "mag_y": 27.9234,
+          "mag_z": -25.6681,
+          "mag_total": 43.6817,
+          "mag_std": 0.2676,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "C-P50": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 49,
+      "orientations": {
+        "0": {
+          "mag_x": -3.846009,
+          "mag_y": 19.781025,
+          "mag_z": -8.542771,
+          "mag_total": 21.913274,
+          "mag_std": 0.733583,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 1.72125,
+          "mag_y": -25.947751,
+          "mag_z": -1.263825,
+          "mag_total": 26.059549,
+          "mag_std": 0.650449,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 49.712702,
+          "mag_y": -15.389551,
+          "mag_z": -1.4304,
+          "mag_total": 52.074473,
+          "mag_std": 0.59786,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 42.437327,
+          "mag_y": 30.541051,
+          "mag_z": -9.2244,
+          "mag_total": 53.098974,
+          "mag_std": 0.639549,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "B-P51": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 50,
+      "orientations": {
+        "0": {
+          "mag_x": -70.682398,
+          "mag_y": -29.781119,
+          "mag_z": 8.63568,
+          "mag_total": 77.187287,
+          "mag_std": 0.47261,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -55.912799,
+          "mag_y": -78.057118,
+          "mag_z": 14.95704,
+          "mag_total": 97.178084,
+          "mag_std": 0.590272,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": -15.13704,
+          "mag_y": -63.481439,
+          "mag_z": 13.43712,
+          "mag_total": 66.634337,
+          "mag_std": 0.467463,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 16.43832,
+          "mag_y": 29.056079,
+          "mag_z": -24.39288,
+          "mag_total": 41.351755,
+          "mag_std": 0.494943,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "C-P52": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 51,
+      "orientations": {
+        "0": {
+          "mag_x": -22.341601,
+          "mag_y": 13.646506,
+          "mag_z": -10.79246,
+          "mag_total": 28.336611,
+          "mag_std": 0.458699,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -9.621626,
+          "mag_y": -23.726149,
+          "mag_z": -8.514674,
+          "mag_total": 27.015834,
+          "mag_std": 0.525167,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 29.033639,
+          "mag_y": -13.89124,
+          "mag_z": -6.348198,
+          "mag_total": 32.814724,
+          "mag_std": 0.416966,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 16.194583,
+          "mag_y": 26.504502,
+          "mag_z": -9.534242,
+          "mag_total": 32.526832,
+          "mag_std": 0.508135,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "C-P53": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 52,
+      "orientations": {
+        "0": {
+          "mag_x": -27.447939,
+          "mag_y": 10.727063,
+          "mag_z": -22.882595,
+          "mag_total": 37.31301,
+          "mag_std": 0.151106,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -15.895501,
+          "mag_y": -29.553282,
+          "mag_z": -22.646063,
+          "mag_total": 40.484562,
+          "mag_std": 0.137372,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 30.624939,
+          "mag_y": -11.906719,
+          "mag_z": -21.111095,
+          "mag_total": 39.058032,
+          "mag_std": 0.16988,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 17.296032,
+          "mag_y": 26.778001,
+          "mag_z": -23.368501,
+          "mag_total": 39.530824,
+          "mag_std": 0.197194,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "C-P54": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 53,
+      "orientations": {
+        "0": {
+          "mag_x": -28.8312,
+          "mag_y": 16.2184,
+          "mag_z": -24.1089,
+          "mag_total": 40.9772,
+          "mag_std": 0.2047,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -14.1726,
+          "mag_y": -27.0481,
+          "mag_z": -25.4422,
+          "mag_total": 39.7883,
+          "mag_std": 0.1697,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 29.4259,
+          "mag_y": -12.7707,
+          "mag_z": -24.0176,
+          "mag_total": 40.0802,
+          "mag_std": 0.1609,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 14.9769,
+          "mag_y": 31.1537,
+          "mag_z": -21.7624,
+          "mag_total": 40.8562,
+          "mag_std": 0.2109,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "C-P55": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 54,
+      "orientations": {
+        "0": {
+          "mag_x": -2.0472,
+          "mag_y": 14.027776,
+          "mag_z": -11.8092,
+          "mag_total": 18.481468,
+          "mag_std": 0.694628,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 8.780625,
+          "mag_y": -24.775426,
+          "mag_z": -8.0049,
+          "mag_total": 27.493102,
+          "mag_std": 0.606195,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 48.819951,
+          "mag_y": -10.428368,
+          "mag_z": -8.16222,
+          "mag_total": 50.596812,
+          "mag_std": 0.635039,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 37.75494,
+          "mag_y": 28.051236,
+          "mag_z": -12.120217,
+          "mag_total": 48.580155,
+          "mag_std": 0.744039,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "B-P56": {
+      "venue": "故宮",
+      "corridor": "B",
+      "distance_m": 55,
+      "orientations": {
+        "0": {
+          "mag_x": -15.09744,
+          "mag_y": 10.26456,
+          "mag_z": -36.110639,
+          "mag_total": 40.514229,
+          "mag_std": 0.598129,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": 0.774,
+          "mag_y": -32.353919,
+          "mag_z": -34.193999,
+          "mag_total": 47.086541,
+          "mag_std": 0.457689,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": 26.056799,
+          "mag_y": -14.1408,
+          "mag_z": -21.0288,
+          "mag_total": 36.357547,
+          "mag_std": 0.465118,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 51.456239,
+          "mag_y": 89.110558,
+          "mag_z": 18.43608,
+          "mag_total": 104.545868,
+          "mag_std": 2.279741,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "C-P57": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 56,
+      "orientations": {
+        "0": {
+          "mag_x": -21.49412,
+          "mag_y": 17.438855,
+          "mag_z": -19.18643,
+          "mag_total": 33.694778,
+          "mag_std": 0.42907,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -10.154357,
+          "mag_y": -21.88636,
+          "mag_z": -18.656265,
+          "mag_total": 30.514485,
+          "mag_std": 0.473932,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 30.391094,
+          "mag_y": -13.36238,
+          "mag_z": -15.83323,
+          "mag_total": 36.795106,
+          "mag_std": 0.422569,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 18.830251,
+          "mag_y": 29.343333,
+          "mag_z": -16.429206,
+          "mag_total": 38.56901,
+          "mag_std": 0.536936,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "C-P58": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 57,
+      "orientations": {
+        "0": {
+          "mag_x": -19.276313,
+          "mag_y": 15.043313,
+          "mag_z": -33.383439,
+          "mag_total": 41.384966,
+          "mag_std": 0.110279,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -20.309345,
+          "mag_y": -24.687751,
+          "mag_z": -29.923032,
+          "mag_total": 43.788854,
+          "mag_std": 0.156679,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 22.659001,
+          "mag_y": -19.433251,
+          "mag_z": -29.000439,
+          "mag_total": 41.621122,
+          "mag_std": 0.143481,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 21.709595,
+          "mag_y": 22.194563,
+          "mag_z": -30.970314,
+          "mag_total": 43.854559,
+          "mag_std": 0.337627,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "C-P60": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 59,
+      "orientations": {
+        "0": {
+          "mag_x": 0.505418,
+          "mag_y": 26.409452,
+          "mag_z": -13.095212,
+          "mag_total": 29.493455,
+          "mag_std": 0.601144,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": -3.749097,
+          "mag_y": -20.772591,
+          "mag_z": -9.655271,
+          "mag_total": 23.229232,
+          "mag_std": 0.599596,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 44.683973,
+          "mag_y": -21.630016,
+          "mag_z": -8.531175,
+          "mag_total": 50.388816,
+          "mag_std": 0.592952,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 49.666493,
+          "mag_y": 27.165513,
+          "mag_z": -12.277184,
+          "mag_total": 57.935097,
+          "mag_std": 0.612664,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "C-P61": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 60,
+      "orientations": {
+        "0": {
+          "mag_x": -10.1412,
+          "mag_y": 84.788638,
+          "mag_z": -3.89976,
+          "mag_total": 85.484598,
+          "mag_std": 0.510176,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -96.148078,
+          "mag_y": -103.289278,
+          "mag_z": -47.029439,
+          "mag_total": 148.746535,
+          "mag_std": 0.497552,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": -49.641359,
+          "mag_y": -92.757118,
+          "mag_z": -46.887119,
+          "mag_total": 115.216023,
+          "mag_std": 0.6892,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": -35.650799,
+          "mag_y": -27.570479,
+          "mag_z": -51.485519,
+          "mag_total": 68.428141,
+          "mag_std": 0.5687,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "C-P62": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 61,
+      "orientations": {
+        "0": {
+          "mag_x": -19.104819,
+          "mag_y": 23.455883,
+          "mag_z": -12.905873,
+          "mag_total": 32.931769,
+          "mag_std": 0.551102,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -14.471963,
+          "mag_y": -25.490401,
+          "mag_z": -12.991154,
+          "mag_total": 32.082892,
+          "mag_std": 0.438192,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 28.801008,
+          "mag_y": -19.979031,
+          "mag_z": -7.930758,
+          "mag_total": 35.975549,
+          "mag_std": 0.550058,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 21.452615,
+          "mag_y": 28.097153,
+          "mag_z": -8.553745,
+          "mag_total": 36.473924,
+          "mag_std": 0.521792,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "C-P63": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 62,
+      "orientations": {
+        "0": {
+          "mag_x": -25.666314,
+          "mag_y": 18.23747,
+          "mag_z": -22.378876,
+          "mag_total": 38.636386,
+          "mag_std": 0.127637,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -24.104438,
+          "mag_y": -28.894032,
+          "mag_z": -19.816032,
+          "mag_total": 42.531342,
+          "mag_std": 0.183522,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 25.191751,
+          "mag_y": -21.433782,
+          "mag_z": -19.733063,
+          "mag_total": 38.516111,
+          "mag_std": 0.117225,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 23.768183,
+          "mag_y": 25.997459,
+          "mag_z": -21.584122,
+          "mag_total": 41.324941,
+          "mag_std": 0.176591,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "C-P64": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 63,
+      "orientations": {
+        "0": {
+          "mag_x": -23.3649,
+          "mag_y": 22.755,
+          "mag_z": -19.4681,
+          "mag_total": 37.9899,
+          "mag_std": 0.2274,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -25.5113,
+          "mag_y": -23.6159,
+          "mag_z": -21.0639,
+          "mag_total": 40.6597,
+          "mag_std": 0.2308,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 25.0662,
+          "mag_y": -27.2814,
+          "mag_z": -20.0858,
+          "mag_total": 42.1528,
+          "mag_std": 0.1414,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 24.7866,
+          "mag_y": 24.5984,
+          "mag_z": -19.195,
+          "mag_total": 39.8505,
+          "mag_std": 0.2902,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "C-P65": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 64,
+      "orientations": {
+        "0": {
+          "mag_x": 1.183689,
+          "mag_y": 26.650611,
+          "mag_z": -6.25122,
+          "mag_total": 27.411959,
+          "mag_std": 0.626507,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": -4.267018,
+          "mag_y": -20.943224,
+          "mag_z": -1.310919,
+          "mag_total": 21.468574,
+          "mag_std": 1.031475,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 44.341427,
+          "mag_y": -21.540751,
+          "mag_z": -0.534525,
+          "mag_total": 49.382328,
+          "mag_std": 1.112908,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 48.899627,
+          "mag_y": 28.651951,
+          "mag_z": -3.845475,
+          "mag_total": 56.824809,
+          "mag_std": 0.796033,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "C-P66": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 65,
+      "orientations": {
+        "0": {
+          "mag_x": -121.331517,
+          "mag_y": -47.500799,
+          "mag_z": -44.782079,
+          "mag_total": 137.781618,
+          "mag_std": 0.953876,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -124.152957,
+          "mag_y": -106.090557,
+          "mag_z": -41.081519,
+          "mag_total": 168.396314,
+          "mag_std": 0.450958,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": -73.118398,
+          "mag_y": -107.251198,
+          "mag_z": -40.261919,
+          "mag_total": 135.906636,
+          "mag_std": 0.496292,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 46.004159,
+          "mag_y": 38.563919,
+          "mag_z": 0.98856,
+          "mag_total": 60.048704,
+          "mag_std": 0.781966,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "C-P67": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 66,
+      "orientations": {
+        "0": {
+          "mag_x": -23.499623,
+          "mag_y": 27.584287,
+          "mag_z": -7.383775,
+          "mag_total": 37.016877,
+          "mag_std": 0.527794,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -23.790667,
+          "mag_y": -26.445582,
+          "mag_z": -8.29888,
+          "mag_total": 36.59087,
+          "mag_std": 0.481633,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 31.821038,
+          "mag_y": -25.126822,
+          "mag_z": -1.607244,
+          "mag_total": 40.587498,
+          "mag_std": 0.460109,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 24.579354,
+          "mag_y": 32.677759,
+          "mag_z": -3.45088,
+          "mag_total": 41.144454,
+          "mag_std": 0.772816,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "C-P68": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 67,
+      "orientations": {
+        "0": {
+          "mag_x": -25.310532,
+          "mag_y": 17.755407,
+          "mag_z": -18.079313,
+          "mag_total": 35.818383,
+          "mag_std": 0.169393,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -21.844876,
+          "mag_y": -31.088439,
+          "mag_z": -12.615938,
+          "mag_total": 40.038392,
+          "mag_std": 0.152233,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 30.530064,
+          "mag_y": -19.195594,
+          "mag_z": -10.929938,
+          "mag_total": 37.699443,
+          "mag_std": 0.182354,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 26.43647,
+          "mag_y": 27.878064,
+          "mag_z": -15.311719,
+          "mag_total": 41.365387,
+          "mag_std": 0.162594,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "C-P69": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 68,
+      "orientations": {
+        "0": {
+          "mag_x": -25.4441,
+          "mag_y": 18.5798,
+          "mag_z": -12.4615,
+          "mag_total": 33.9014,
+          "mag_std": 0.1857,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -18.0425,
+          "mag_y": -28.0114,
+          "mag_z": -12.5667,
+          "mag_total": 35.6252,
+          "mag_std": 0.2336,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 26.1945,
+          "mag_y": -19.5995,
+          "mag_z": -9.9854,
+          "mag_total": 34.2208,
+          "mag_std": 0.1368,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 19.8247,
+          "mag_y": 24.6679,
+          "mag_z": -9.1092,
+          "mag_total": 32.9502,
+          "mag_std": 0.24,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "C-P70": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 69,
+      "orientations": {
+        "0": {
+          "mag_x": -1.153503,
+          "mag_y": 19.277798,
+          "mag_z": 4.196976,
+          "mag_total": 19.78684,
+          "mag_std": 0.693118,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 5.897025,
+          "mag_y": -20.740276,
+          "mag_z": 7.47075,
+          "mag_total": 22.839342,
+          "mag_std": 0.578225,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 46.109402,
+          "mag_y": -11.74065,
+          "mag_z": 9.185025,
+          "mag_total": 48.467792,
+          "mag_std": 0.532812,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 40.385627,
+          "mag_y": 29.174776,
+          "mag_z": 4.52055,
+          "mag_total": 50.035294,
+          "mag_std": 0.622285,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "C-P71": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 70,
+      "orientations": {
+        "0": {
+          "mag_x": -28.924799,
+          "mag_y": 17.00304,
+          "mag_z": -6.13632,
+          "mag_total": 34.115164,
+          "mag_std": 0.462093,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -17.57424,
+          "mag_y": -25.673999,
+          "mag_z": -1.12944,
+          "mag_total": 31.143731,
+          "mag_std": 0.512089,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": 22.94856,
+          "mag_y": -13.5312,
+          "mag_z": -2.13912,
+          "mag_total": 26.735662,
+          "mag_std": 0.505769,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 10.9284,
+          "mag_y": 31.299839,
+          "mag_z": -6.86496,
+          "mag_total": 33.866312,
+          "mag_std": 0.470675,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "C-P72": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 71,
+      "orientations": {
+        "0": {
+          "mag_x": -22.76501,
+          "mag_y": 12.992515,
+          "mag_z": 1.199588,
+          "mag_total": 26.248931,
+          "mag_std": 0.458746,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -8.240969,
+          "mag_y": -20.727274,
+          "mag_z": 0.71004,
+          "mag_total": 22.333824,
+          "mag_std": 0.53522,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 27.541345,
+          "mag_y": -11.037424,
+          "mag_z": 2.275783,
+          "mag_total": 29.769935,
+          "mag_std": 0.485793,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 13.094618,
+          "mag_y": 29.277499,
+          "mag_z": 2.677264,
+          "mag_total": 32.245328,
+          "mag_std": 0.658617,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "C-P73": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 72,
+      "orientations": {
+        "0": {
+          "mag_x": -24.436782,
+          "mag_y": 8.931188,
+          "mag_z": -15.012001,
+          "mag_total": 30.040631,
+          "mag_std": 0.16975,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -15.302813,
+          "mag_y": -26.133939,
+          "mag_z": -12.235219,
+          "mag_total": 32.665875,
+          "mag_std": 0.146757,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 25.934907,
+          "mag_y": -11.630625,
+          "mag_z": -11.5545,
+          "mag_total": 30.68479,
+          "mag_std": 0.15698,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 16.152844,
+          "mag_y": 24.439126,
+          "mag_z": -13.770751,
+          "mag_total": 32.371525,
+          "mag_std": 0.146968,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "C-P74": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 73,
+      "orientations": {
+        "0": {
+          "mag_x": -21.7891,
+          "mag_y": 15.8638,
+          "mag_z": -15.0798,
+          "mag_total": 30.9077,
+          "mag_std": 0.1957,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -14.6578,
+          "mag_y": -23.5134,
+          "mag_z": -13.8124,
+          "mag_total": 30.9717,
+          "mag_std": 0.3004,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 22.4663,
+          "mag_y": -15.4717,
+          "mag_z": -12.2773,
+          "mag_total": 29.9181,
+          "mag_std": 0.1001,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 12.9025,
+          "mag_y": 22.4514,
+          "mag_z": -13.8773,
+          "mag_total": 29.4292,
+          "mag_std": 0.2917,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "C-P75": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 74,
+      "orientations": {
+        "0": {
+          "mag_x": 0.651411,
+          "mag_y": 16.816407,
+          "mag_z": -1.740726,
+          "mag_total": 16.942466,
+          "mag_std": 0.589374,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 6.329625,
+          "mag_y": -20.419426,
+          "mag_z": 1.944,
+          "mag_total": 21.49532,
+          "mag_std": 0.750107,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 46.300735,
+          "mag_y": -9.933629,
+          "mag_z": 0.492738,
+          "mag_total": 47.367088,
+          "mag_std": 0.526664,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 36.636377,
+          "mag_y": 28.100926,
+          "mag_z": -2.80125,
+          "mag_total": 46.274784,
+          "mag_std": 0.797438,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "C-P76": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 75,
+      "orientations": {
+        "0": {
+          "mag_x": -26.284079,
+          "mag_y": 14.05008,
+          "mag_z": -20.33808,
+          "mag_total": 36.189472,
+          "mag_std": 1.12167,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -14.94216,
+          "mag_y": -28.790639,
+          "mag_z": -17.23992,
+          "mag_total": 36.747013,
+          "mag_std": 0.522623,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": 26.395679,
+          "mag_y": -14.64072,
+          "mag_z": -19.05192,
+          "mag_total": 35.845637,
+          "mag_std": 3.496315,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 13.55808,
+          "mag_y": 26.103359,
+          "mag_z": -20.92752,
+          "mag_total": 36.116378,
+          "mag_std": 1.739326,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "C-P77": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 76,
+      "orientations": {
+        "0": {
+          "mag_x": -18.799375,
+          "mag_y": 12.794965,
+          "mag_z": -12.70066,
+          "mag_total": 26.095484,
+          "mag_std": 0.466418,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -8.230642,
+          "mag_y": -23.945727,
+          "mag_z": -9.357926,
+          "mag_total": 27.055628,
+          "mag_std": 0.595215,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 26.691721,
+          "mag_y": -13.940145,
+          "mag_z": -8.078338,
+          "mag_total": 31.199688,
+          "mag_std": 0.461345,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 16.944503,
+          "mag_y": 22.958067,
+          "mag_z": -11.09262,
+          "mag_total": 30.643976,
+          "mag_std": 0.496925,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "C-P78": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 77,
+      "orientations": {
+        "0": {
+          "mag_x": -22.41422,
+          "mag_y": 11.312063,
+          "mag_z": -26.050501,
+          "mag_total": 36.189925,
+          "mag_std": 0.144255,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -15.147657,
+          "mag_y": -26.137314,
+          "mag_z": -24.603657,
+          "mag_total": 38.971171,
+          "mag_std": 0.215807,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 25.226157,
+          "mag_y": -11.259,
+          "mag_z": -24.369657,
+          "mag_total": 36.839335,
+          "mag_std": 0.154482,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 14.761782,
+          "mag_y": 23.020688,
+          "mag_z": -24.824439,
+          "mag_total": 36.941748,
+          "mag_std": 0.201421,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "C-P79": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 78,
+      "orientations": {
+        "0": {
+          "mag_x": -23.5241,
+          "mag_y": 16.9104,
+          "mag_z": -26.2112,
+          "mag_total": 39.0875,
+          "mag_std": 0.3299,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -18.01,
+          "mag_y": -25.5807,
+          "mag_z": -24.3537,
+          "mag_total": 39.6763,
+          "mag_std": 0.2109,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 24.3974,
+          "mag_y": -18.8464,
+          "mag_z": -24.3804,
+          "mag_total": 39.315,
+          "mag_std": 0.1178,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 19.1765,
+          "mag_y": 18.5633,
+          "mag_z": -27.6581,
+          "mag_total": 38.5059,
+          "mag_std": 0.2239,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "D-P80": {
+      "venue": "故宮",
+      "corridor": "D",
+      "distance_m": 79,
+      "orientations": {
+        "0": {
+          "mag_x": 4.00935,
+          "mag_y": 18.258826,
+          "mag_z": -9.776775,
+          "mag_total": 21.121944,
+          "mag_std": 0.809477,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 5.819025,
+          "mag_y": -19.525051,
+          "mag_z": -8.2689,
+          "mag_total": 22.017325,
+          "mag_std": 0.761936,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 42.707381,
+          "mag_y": -12.893383,
+          "mag_z": -9.115888,
+          "mag_total": 45.544551,
+          "mag_std": 0.59446,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 39.157306,
+          "mag_y": 22.890287,
+          "mag_z": -10.985091,
+          "mag_total": 46.682426,
+          "mag_std": 0.693449,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "D-P81": {
+      "venue": "故宮",
+      "corridor": "D",
+      "distance_m": 80,
+      "orientations": {
+        "0": {
+          "mag_x": -18.70968,
+          "mag_y": 12.846,
+          "mag_z": -18.0168,
+          "mag_total": 28.990124,
+          "mag_std": 0.567774,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -13.20312,
+          "mag_y": -26.115839,
+          "mag_z": -15.42216,
+          "mag_total": 33.090814,
+          "mag_std": 0.560488,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": 21.78672,
+          "mag_y": -17.1372,
+          "mag_z": -17.0064,
+          "mag_total": 32.541191,
+          "mag_std": 0.474849,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 14.54304,
+          "mag_y": 20.0832,
+          "mag_z": -22.733279,
+          "mag_total": 33.646075,
+          "mag_std": 0.451809,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "D-P82": {
+      "venue": "故宮",
+      "corridor": "D",
+      "distance_m": 81,
+      "orientations": {
+        "0": {
+          "mag_x": -17.083484,
+          "mag_y": 13.967259,
+          "mag_z": -10.163398,
+          "mag_total": 24.314217,
+          "mag_std": 0.577643,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -7.656912,
+          "mag_y": -19.837259,
+          "mag_z": -9.259809,
+          "mag_total": 23.211888,
+          "mag_std": 0.52405,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 24.812249,
+          "mag_y": -8.72535,
+          "mag_z": -8.27848,
+          "mag_total": 27.599209,
+          "mag_std": 0.473443,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 16.128935,
+          "mag_y": 20.54692,
+          "mag_z": -9.653165,
+          "mag_total": 27.868743,
+          "mag_std": 0.429928,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "D-P83": {
+      "venue": "故宮",
+      "corridor": "D",
+      "distance_m": 82,
+      "orientations": {
+        "0": {
+          "mag_x": -19.733063,
+          "mag_y": 11.67375,
+          "mag_z": -24.894095,
+          "mag_total": 33.845328,
+          "mag_std": 0.188757,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -16.541344,
+          "mag_y": -21.417188,
+          "mag_z": -22.690501,
+          "mag_total": 35.318089,
+          "mag_std": 0.145119,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 19.797938,
+          "mag_y": -16.482845,
+          "mag_z": -22.289719,
+          "mag_total": 34.070738,
+          "mag_std": 0.11448,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 19.319345,
+          "mag_y": 20.576063,
+          "mag_z": -24.063563,
+          "mag_total": 37.094465,
+          "mag_std": 0.199925,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "C-P84": {
+      "venue": "故宮",
+      "corridor": "C",
+      "distance_m": 83,
+      "orientations": {
+        "0": {
+          "mag_x": -20.7328,
+          "mag_y": 19.3318,
+          "mag_z": -29.2149,
+          "mag_total": 40.73,
+          "mag_std": 0.2889,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -19.3595,
+          "mag_y": -21.9497,
+          "mag_z": -28.5342,
+          "mag_total": 40.8979,
+          "mag_std": 0.2319,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "D-P84": {
+      "venue": "故宮",
+      "corridor": "D",
+      "distance_m": 83,
+      "orientations": {
+        "180": {
+          "mag_x": 23.6332,
+          "mag_y": -21.1374,
+          "mag_z": -27.3044,
+          "mag_total": 41.8524,
+          "mag_std": 0.167,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 23.6877,
+          "mag_y": 19.4243,
+          "mag_z": -28.4606,
+          "mag_total": 41.819,
+          "mag_std": 0.3018,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "D-P85": {
+      "venue": "故宮",
+      "corridor": "D",
+      "distance_m": 84,
+      "orientations": {
+        "0": {
+          "mag_x": 2.285775,
+          "mag_y": 19.087426,
+          "mag_z": -19.157926,
+          "mag_total": 27.17454,
+          "mag_std": 0.804828,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 2.3355,
+          "mag_y": -20.452276,
+          "mag_z": -13.654876,
+          "mag_total": 24.819109,
+          "mag_std": 0.843543,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 40.553917,
+          "mag_y": -17.451808,
+          "mag_z": -16.048344,
+          "mag_total": 46.989934,
+          "mag_std": 0.626365,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 39.459946,
+          "mag_y": 20.656656,
+          "mag_z": -21.881782,
+          "mag_total": 49.634653,
+          "mag_std": 0.953938,
+          "device": "samsung SM-S9060"
+        }
+      }
+    },
+    "D-P86": {
+      "venue": "故宮",
+      "corridor": "D",
+      "distance_m": 85,
+      "orientations": {
+        "0": {
+          "mag_x": -18.64104,
+          "mag_y": 18.1452,
+          "mag_z": -38.614559,
+          "mag_total": 46.571251,
+          "mag_std": 0.384404,
+          "device": "samsung SM-X820"
+        },
+        "90": {
+          "mag_x": -20.4648,
+          "mag_y": -26.593679,
+          "mag_z": -38.212799,
+          "mag_total": 50.873278,
+          "mag_std": 0.483941,
+          "device": "samsung SM-X820"
+        },
+        "180": {
+          "mag_x": 18.04944,
+          "mag_y": -25.605359,
+          "mag_z": -41.377439,
+          "mag_total": 51.920182,
+          "mag_std": 0.413549,
+          "device": "samsung SM-X820"
+        },
+        "270": {
+          "mag_x": 22.917359,
+          "mag_y": 18.64416,
+          "mag_z": -44.735279,
+          "mag_total": 53.621784,
+          "mag_std": 0.392867,
+          "device": "samsung SM-X820"
+        }
+      }
+    },
+    "D-P87": {
+      "venue": "故宮",
+      "corridor": "D",
+      "distance_m": 86,
+      "orientations": {
+        "0": {
+          "mag_x": -13.804909,
+          "mag_y": 24.537525,
+          "mag_z": -25.091264,
+          "mag_total": 37.742014,
+          "mag_std": 0.522872,
+          "device": "realme RMX3231"
+        },
+        "90": {
+          "mag_x": -18.938012,
+          "mag_y": -16.608785,
+          "mag_z": -27.919909,
+          "mag_total": 37.669225,
+          "mag_std": 0.533839,
+          "device": "realme RMX3231"
+        },
+        "180": {
+          "mag_x": 24.419452,
+          "mag_y": -26.185125,
+          "mag_z": -27.913483,
+          "mag_total": 45.469041,
+          "mag_std": 0.500329,
+          "device": "realme RMX3231"
+        },
+        "270": {
+          "mag_x": 30.216731,
+          "mag_y": 18.862454,
+          "mag_z": -25.913795,
+          "mag_total": 44.0702,
+          "mag_std": 0.495871,
+          "device": "realme RMX3231"
+        }
+      }
+    },
+    "D-P88": {
+      "venue": "故宮",
+      "corridor": "D",
+      "distance_m": 87,
+      "orientations": {
+        "0": {
+          "mag_x": -21.052594,
+          "mag_y": 14.875501,
+          "mag_z": -35.97347,
+          "mag_total": 44.257743,
+          "mag_std": 0.164586,
+          "device": "samsung SM-S9480"
+        },
+        "90": {
+          "mag_x": -21.92447,
+          "mag_y": -24.291564,
+          "mag_z": -34.522314,
+          "mag_total": 47.568008,
+          "mag_std": 0.165863,
+          "device": "samsung SM-S9480"
+        },
+        "180": {
+          "mag_x": 22.690313,
+          "mag_y": -17.920032,
+          "mag_z": -32.298658,
+          "mag_total": 43.353558,
+          "mag_std": 0.147077,
+          "device": "samsung SM-S9480"
+        },
+        "270": {
+          "mag_x": 22.453782,
+          "mag_y": 20.952094,
+          "mag_z": -32.714158,
+          "mag_total": 44.872876,
+          "mag_std": 0.163659,
+          "device": "samsung SM-S9480"
+        }
+      }
+    },
+    "D-P89": {
+      "venue": "故宮",
+      "corridor": "D",
+      "distance_m": 88,
+      "orientations": {
+        "0": {
+          "mag_x": -17.5027,
+          "mag_y": 18.21,
+          "mag_z": -33.9323,
+          "mag_total": 42.3096,
+          "mag_std": 0.2179,
+          "device": "realme RMX2144"
+        },
+        "90": {
+          "mag_x": -19.1541,
+          "mag_y": -22.7813,
+          "mag_z": -35.516,
+          "mag_total": 46.3471,
+          "mag_std": 0.2442,
+          "device": "realme RMX2144"
+        },
+        "180": {
+          "mag_x": 20.2998,
+          "mag_y": -22.285,
+          "mag_z": -33.6381,
+          "mag_total": 45.1757,
+          "mag_std": 0.1342,
+          "device": "realme RMX2144"
+        },
+        "270": {
+          "mag_x": 22.3892,
+          "mag_y": 14.6553,
+          "mag_z": -31.1143,
+          "mag_total": 41.0416,
+          "mag_std": 0.2025,
+          "device": "realme RMX2144"
+        }
+      }
+    },
+    "D-P90": {
+      "venue": "故宮",
+      "corridor": "D",
+      "distance_m": 89,
+      "orientations": {
+        "0": {
+          "mag_x": 8.065751,
+          "mag_y": 21.930772,
+          "mag_z": -10.515802,
+          "mag_total": 25.640987,
+          "mag_std": 0.683665,
+          "device": "samsung SM-S9060"
+        },
+        "90": {
+          "mag_x": 1.549875,
+          "mag_y": -14.137126,
+          "mag_z": -9.500475,
+          "mag_total": 17.142603,
+          "mag_std": 0.742505,
+          "device": "samsung SM-S9060"
+        },
+        "180": {
+          "mag_x": 36.546319,
+          "mag_y": -18.715846,
+          "mag_z": -8.419606,
+          "mag_total": 41.929704,
+          "mag_std": 0.595403,
+          "device": "samsung SM-S9060"
+        },
+        "270": {
+          "mag_x": 44.80474,
+          "mag_y": 18.034273,
+          "mag_z": -9.509632,
+          "mag_total": 49.234045,
+          "mag_std": 0.670833,
+          "device": "samsung SM-S9060"
+        }
+      }
+    }
+  }
+}
